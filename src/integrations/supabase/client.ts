@@ -1,0 +1,1 @@
+// Removed: Supabase client is no longer used. Use Flask backend API instead.
